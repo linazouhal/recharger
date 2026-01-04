@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Recharger carte | E-Wallet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="/index.html" class="logo">E-Wallet</a>
+      <ul class="nav-links">
+        <li><a href="/src/view/dashboard.html">Dashboard</a></li>
+        <li><a href="#">Recharger</a></li>
+        <li><a href="/index.html">Déconnexion</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Recharger une carte</h1>
+        <p>Choisissez une carte et entrez le montant à recharger</p>
+
+    
+        <div class="input-group">
+          <label for="numcard">Numéro de carte</label>
+          <input
+            type="number"
+            id="numcard"
+            placeholder="Ex: 1 ou 2"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label for="code">Code de la carte</label>
+          <input
+            type="password"
+            id="code"
+            placeholder="Code de la carte"
+            required
+          >
+        </div>
+
+        
+        <div class="input-group">
+          <label for="montant">Montant</label>
+          <input
+            type="number"
+            id="montant"
+            placeholder="Montant à recharger"
+            required
+          >
+        </div>
+
+        <p id="result"></p>
+
+        <button id="rechargerBtn" class="btn btn-primary">
+          Recharger
+        </button>
+      </div>
+    </section>
+  </main>
+
+ 
+  <footer>
+    <p>&copy; 2025 E-Wallet. Tous droits réservés.</p>
+  </footer>
+
+ 
+  <script type="module" src="/src/Controller/recharger.js"></script>
+
+</body>
+</html>
